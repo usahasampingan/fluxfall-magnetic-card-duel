@@ -15,6 +15,13 @@ is a **RING-OUT +4**. Opposite poles **attract** into a **FLUX LOCK**
 (+1 power, shield against one shove). One decision — which pole faces
 up — drives the whole chain: shove, shift, induction, counter-shove.
 
+Every card is presented like a collectible: a rarity frame (silver /
+cyan foil / gold holo by tier), a large procedural emblem per family
+(Coil spiral, Anchor, Lancer spear, Mirror, Surge bolt, Warden shield)
+drawn on canvas, a name plate, and N/S face-power pills. Reaction
+badges ride the top edge of the slot they fired on, so the chain reads
+without ever covering a card name.
+
 ## Depth, counted
 
 - **36 unique cards × 2 faces = 72 faces**, 6 families of 6 (Coil,

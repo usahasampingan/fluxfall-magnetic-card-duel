@@ -403,11 +403,13 @@ function setupShot(name) {
       { type: 'FLUX_LOCK', text: 'FLUX LOCK +1 — opposite poles attract' },
       { type: 'INDUCTION', text: 'INDUCTION +1⚡ — Dynamo Saint harvests the shift' },
     ];
+    // Badges ride each slot's top edge (renderer anchors dy<=0 there),
+    // so no reaction label ever covers a card name on the cover.
     labels = [
-      { type: 'RING_OUT', text: 'RING-OUT +4', slot: 7, t0: 0, dy: -34 },
-      { type: 'CASCADE', text: 'CASCADE ×3', slot: 5, t0: 0, dy: -52 },
-      { type: 'FLUX_LOCK', text: 'FLUX LOCK +1', slot: 10, t0: 0, dy: 58 },
-      { type: 'INDUCTION', text: 'INDUCTION +1⚡', slot: 4, t0: 0, dy: 118, dx: 46 },
+      { type: 'RING_OUT', text: 'RING-OUT +4', slot: 7, t0: 0, dy: 0, dx: -38 },
+      { type: 'CASCADE', text: 'CASCADE ×3', slot: 5, t0: 0, dy: 0, dx: 16 },
+      { type: 'FLUX_LOCK', text: 'FLUX LOCK +1', slot: 10, t0: 0, dy: 0 },
+      { type: 'INDUCTION', text: 'INDUCTION +1⚡', slot: 4, t0: 0, dy: 0, dx: 4 },
     ];
     arrows = [{ fromSlot: 5, toSlot: 7, dx: 1, dy: 0, offBoard: true }];
   } else if (name === 'puzzle') {
@@ -429,7 +431,7 @@ function setupShot(name) {
       { type: 'CASCADE', text: 'Cascade the top row for the first ring-out' },
       { type: 'POLARITY_SWAP', text: 'Mirror-swap the flux-locked rim card' },
     ];
-    labels = [{ type: 'RING_OUT', text: 'SOLVED 27/30', slot: 3, t0: 0, dy: 36 }];
+    labels = [{ type: 'RING_OUT', text: 'SOLVED 27/30', slot: 7, t0: 0, dy: 0, dx: -38 }];
   } else if (name === 'duel') {
     mode = 'duel';
     arenaIndex = 4;
@@ -449,8 +451,8 @@ function setupShot(name) {
     selectedPole = 'S';
     message = 'Low energy, board crowded — the Fluxmaster is pressing.';
     labels = [
-      { type: 'CASCADE', text: 'CASCADE ×3', slot: 6, t0: 0, dy: -40 },
-      { type: 'PIN', text: 'PIN', slot: 4, t0: 0, dy: -30 },
+      { type: 'CASCADE', text: 'CASCADE ×3', slot: 6, t0: 0, dy: 0 },
+      { type: 'PIN', text: 'PIN', slot: 4, t0: 0, dy: 0 },
     ];
     arrows = [{ fromSlot: 6, toSlot: 4, dx: -1, dy: 0, offBoard: false }];
   } else if (name === 'victory') {
